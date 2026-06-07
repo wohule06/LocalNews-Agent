@@ -9,7 +9,8 @@ def search_news(topic: str, count: int = 3) -> str:
     :return: 格式化的原始新闻字符串（标题+简介+链接）
     """
     # 1. 直接填写你的有效API密钥（已验证可用，删除错误的环境变量读取）
-    api_key = "1fd3a3a779074ac0b76c6c9db1ce2e20"
+    # 获取API  https://newsapi.org/
+    api_key = "传入你的api"
     base_url = "https://newsapi.org/v2/everything"
 
     # 2. 请求参数（关键词、排序方式、语言、数量）
